@@ -142,12 +142,12 @@ The feature importance analysis indicates that the AF/RA Ratio, Average Frequenc
 
 ## Authors
 
+*Biswa Ranjan Mohanty
 * Arnav Patel
-* Biswa Ranjan Mohanty
 * Disha Walia
 * Kuna Tarun Sai
 
-Department of Artificial Intelligence & Data Science
+School of Artificial Intelligence
 Amrita Vishwa Vidyapeetham
 Faridabad, Haryana, India
 
